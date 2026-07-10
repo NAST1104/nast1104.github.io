@@ -1,8 +1,7 @@
 import { MapPin, Navigation } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
-// Replace this placeholder with your actual Google Maps link.
-const GOOGLE_MAPS_URL = 'https://maps.google.com/?q=Divine+Garden'
+const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/MfEo1vFubLXeFm3bA?g_st=ic'
 
 export function Location() {
   return (

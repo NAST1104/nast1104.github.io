@@ -3,10 +3,11 @@ import { Reveal } from '@/components/reveal'
 import { Flourish } from '@/components/flourish'
 
 const photos = [
-  { src: '/images/couple-3.png', alt: 'The couple walking through a garden path', tall: true },
-  { src: '/images/couple-1.png', alt: 'The couple laughing together', tall: false },
-  { src: '/images/couple-2.png', alt: 'A tender moment between the couple', tall: false },
-  { src: '/images/couple-4.png', alt: 'The couple beneath a floral arch', tall: true },
+  { src: '/images/couple-1.png', alt: 'Nethmina and Kavisha smiling together', tall: true },
+  { src: '/images/couple-2.png', alt: 'Kavisha gazing up at Nethmina', tall: true },
+  { src: '/images/couple-3.png', alt: 'Nethmina and Kavisha standing together', tall: true },
+  { src: '/images/couple-5.png', alt: 'Portrait of Nethmina', tall: false },
+  { src: '/images/couple-4.png', alt: 'Kavisha in a flowing gown with roses', tall: true },
 ]
 
 export function Gallery() {
